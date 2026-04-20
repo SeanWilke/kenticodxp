@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>KenticoWebsite</RootNamespace>
+    <AssemblyName>KenticoWebsite</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Xperience by Kentico core web app package (includes admin interface) -->
+    <PackageReference Include="Kentico.Xperience.WebApp" Version="31.2.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Exclude sensitive local config from publish -->
+    <Content Update="appsettings.Development.json">
+      <CopyToPublishDirectory>Never</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

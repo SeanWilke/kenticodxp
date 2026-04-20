@@ -1,0 +1,76 @@
+## .NET / Visual Studio
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.vspscc
+*.vssscc
+[Tt]emp/
+[Ll]ogs/
+[Ll]og/
+
+## Build output
+[Bb]uild/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+## NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+## Rider
+.idea/
+
+## VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+## Kentico-specific
+# Exclude generated/cached Kentico files
+**/CMSApp_AppData/
+**/App_Data/CMSFiles/
+**/App_Data/CMSModules/
+**/App_Data/CMSTemp/
+**/CMS/CMSScripts/CMSModules/Ecommerce/
+# License file (never commit licenses)
+License/
+*.lic
+
+## Secrets / sensitive config
+appsettings.Production.json
+appsettings.Staging.json
+**/secrets.json
+
+## Node / frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+
+## macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+## Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+## Docker
+.env
